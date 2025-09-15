@@ -1,12 +1,13 @@
 import { NextResponse } from 'next/server'
 import type { NextRequest } from 'next/server'
 
-const locales = ['en-us', 'en-in', 'en-ca', 'en-ae'] as const
+const locales = ['en-in', 'en-us', 'en-gb', 'en-ae'] as const
 
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl
   const isLocalePrefixed = locales.some((locale) => pathname.startsWith(`/${locale}`))
 
+  // Allow Next.js internals
   if (
     pathname.startsWith('/_next') ||
     pathname.startsWith('/api') ||
@@ -16,13 +17,21 @@ export function middleware(request: NextRequest) {
     return NextResponse.next()
   }
 
-  if (!isLocalePrefixed && pathname === '/') {
+  // If already locale-prefixed, rewrite internally to the underlying path
+  if (isLocalePrefixed) {
     const url = request.nextUrl.clone()
-    url.pathname = '/en-us'
-    return NextResponse.redirect(url)
+    const stripped = pathname.replace(/^\/(en-in|en-us|en-gb|en-ae)(?=\/|$)/, '') || '/'
+    url.pathname = stripped
+    return NextResponse.rewrite(url)
   }
 
-  return NextResponse.next()
+  // If no locale prefix, redirect to default locale while preserving the path
+  const url = request.nextUrl.clone()
+  url.pathname = `/en-in${pathname === '/' ? '' : pathname}`
+  return NextResponse.redirect(url)
+
+  // Not reached
+  // return NextResponse.next()
 }
 
 export const config = {

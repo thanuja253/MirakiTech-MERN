@@ -2,7 +2,14 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --e-global-color-3f5ca2c: #333333;
+}
+
 html, body {
   height: 100%;
 }
+
+
+
 
