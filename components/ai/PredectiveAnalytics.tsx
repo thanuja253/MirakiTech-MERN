@@ -2,12 +2,63 @@
 import Header from '@/components/header/header';
 import Footer from '@/components/footer/footer';
 import WhyChoose from '@/components/ai/whychoose';
+import Reasons from '@/components/ai/Reasons';
 import SuccessStoriesAI from '@/components/ai/SuccessStoriesAI';
 
 export default function PredectiveAnalytics() {
   return (
     <div className="min-h-screen">
       <Header />
+      {/* Predictive Analytics Banner with overlay text */}
+      <div className="w-full">
+        <div
+          className="relative h-[420px] md:h-[520px] lg:h-[600px]"
+          style={{
+            backgroundImage: 'url(https://cdn.mirakitech.com/ai-services/predictive-analytics/predictive-banner.png)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            backgroundRepeat: 'no-repeat',
+          }}
+        >
+          <div className="absolute inset-0 flex items-center">
+            <div className="max-w-7xl mx-auto px-2 md:px-4">
+              <p
+                style={{
+                  color: '#FFFFFFF2',
+                  fontFamily: '"Nunito Sans", Sans-serif',
+                  fontSize: '21px',
+                  fontWeight: 700,
+                }}
+              >
+                Home / Services / AI & ML / Predictive Analytics
+              </p>
+              <h1
+                style={{
+                  color: '#FFFFFFF2',
+                  fontFamily: '"Nunito Sans", Sans-serif',
+                  fontSize: '21px',
+                  fontWeight: 700,
+                  marginTop: '14px',
+                }}
+              >
+                Predictive Analytics
+              </h1>
+              <p
+                style={{
+                  color: '#FFFFFFF2',
+                  fontFamily: '"Nunito Sans", Sans-serif',
+                  fontSize: '21px',
+                  fontWeight: 600,
+                  lineHeight: '29px',
+                  marginTop: '14px',
+                }}
+              >
+                Do away with 'what-ifs,' confidently predict market trends, and boost your market share rapidly
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
       
       {/* Main Content Section */}
       <div className="bg-white py-16">
@@ -123,6 +174,7 @@ export default function PredectiveAnalytics() {
         </div>
       </div>
 
+      <Reasons />
       <WhyChoose />
       <SuccessStoriesAI />
       <Footer />

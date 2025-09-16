@@ -15,9 +15,7 @@ const reasons: Reason[] = [
     description:
       "Cutting-edge methodologies and strategic partnership with top analytics solution brands.",
     icon: (
-      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="text-white/90">
-        <path d="M12 2l1.9 3.9L18 7l-3 3 .7 4.1L12 12.9 8.3 14l.7-4L6 7l4.1-1.1L12 2z" />
-      </svg>
+      <img src="https://cdn.mirakitech.com/ai-services/predictive-analytics/buld-ico.svg" alt="Best-in-breed" width={60} height={60} />
     ),
   },
   {
@@ -25,10 +23,7 @@ const reasons: Reason[] = [
     title: "Actionable Intelligence",
     description: "Data-driven recommendations that fuel smarter business decisions",
     icon: (
-      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="text-white/90">
-        <path d="M12 20c4.418 0 8-3.582 8-8S16.418 4 12 4 4 7.582 4 12s3.582 8 8 8z" />
-        <path d="M9 10h.01M15 10h.01M8 15c1.333-1 2.667-1 4 0s2.667 1 4 0" />
-      </svg>
+      <img src="https://cdn.mirakitech.com/ai-services/predictive-analytics/huai-ico.svg" alt="Actionable Intelligence" width={60} height={60} />
     ),
   },
   {
@@ -36,10 +31,7 @@ const reasons: Reason[] = [
     title: "Unbeatable Expertise",
     description: "Professionals with deep industry knowledge and advanced AI skills",
     icon: (
-      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="text-white/90">
-        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z" />
-        <path d="M20 21a8 8 0 10-16 0" />
-      </svg>
+      <img src="https://cdn.mirakitech.com/ai-services/predictive-analytics/handstar-ico.svg" alt="Unbeatable Expertise" width={60} height={60} />
     ),
   },
   {
@@ -47,35 +39,31 @@ const reasons: Reason[] = [
     title: "Trusted Partnerships",
     description: "Long-term collaborations delivering measurable outcomes",
     icon: (
-      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="text-white/90">
-        <path d="M20 7h-7l-2-2H4a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z" />
-        <path d="M8 12h8" />
-      </svg>
+      <img src="https://cdn.mirakitech.com/ai-services/predictive-analytics/handsk-ico.svg" alt="Trusted Partnerships" width={60} height={60} />
     ),
   },
 ];
 
 const Reasons: React.FC = () => {
   return (
-    <section className="bg-[#0C1726]">
+    <section className="bg-[#0A152B]">
       <div className="max-w-[1248px] mx-auto px-4 lg:px-8 py-14 md:py-16 lg:py-20">
-        <div className="flex items-start justify-between mb-10 md:mb-14">
+        <div className="flex items-start justify-between mb-8 md:mb-12">
           <h2
-            className="text-white max-w-4xl"
+            className="max-w-4xl"
             style={{
+              color: '#FFFFFF',
               fontFamily: '"Nunito Sans", Sans-serif',
-              fontSize: "48px",
-              fontWeight: 800,
-              lineHeight: "60px",
+              fontSize: '36px',
+              fontWeight: 700,
+              lineHeight: '50px',
             }}
           >
-            Here’ are the Reasons; why we're the best in
-            <br />
-            Predictive Analytics
+            Here’ are the Reasons; why we're the best in Predictive Analytics
           </h2>
           <a
             href="#contact"
-            className="hidden md:inline-flex items-center gap-2 text-white/90 hover:text-white border border-white/20 hover:border-white rounded-xl px-5 py-3 transition-colors"
+            className="hidden md:inline-flex items-center gap-2 text-white hover:text-white border border-white rounded-xl px-5 py-3 transition-colors"
             style={{ fontFamily: '"Nunito Sans", Sans-serif', fontWeight: 600 }}
           >
             Contact Us
@@ -84,31 +72,34 @@ const Reasons: React.FC = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
-          {reasons.concat(reasons.slice(0, 2)).map((item) => (
+          {reasons.map((item) => (
             <div
               key={item.id + "-card"}
-              className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-[1px] p-7 md:p-9"
+              className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-[1px] p-7 md:p-9 w-full max-w-[610px] min-h-[243px]"
             >
               <div className="flex items-start gap-4">
                 <div className="flex-shrink-0 mt-1">{item.icon}</div>
                 <div>
                   <h3
-                    className="text-white mb-2"
+                    className="mb-2"
                     style={{
+                      color: '#FFFFFF',
                       fontFamily: '"Nunito Sans", Sans-serif',
-                      fontSize: "32px",
-                      fontWeight: 800,
-                      lineHeight: "40px",
+                      fontSize: '30px',
+                      fontWeight: 700,
+                      lineHeight: '37px',
                     }}
                   >
                     {item.title}
                   </h3>
                   <p
-                    className="text-white/70"
+                    className=""
                     style={{
+                      color: '#FFFFFFD4',
                       fontFamily: '"Nunito Sans", Sans-serif',
-                      fontSize: "20px",
-                      lineHeight: "34px",
+                      fontSize: '20px',
+                      fontWeight: 400,
+                      lineHeight: '32px',
                     }}
                   >
                     {item.description}

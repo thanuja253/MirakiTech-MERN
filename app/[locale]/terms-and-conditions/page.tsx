@@ -1,11 +1,13 @@
 import Footer from "@/components/footer/footer";
 import TalkToUs from "@/components/talktous/talk";
 import LegalDocument from "@/components/Terms/terms";
+import Header from "@/components/header/header";
 
 
 const Policy = () => {
   return (
     <>
+      <Header />
       <div
         className="relative bg-cover text-center mt-[-140px] mb-0 transition-all duration-300 px-4"
         style={{

@@ -77,9 +77,9 @@ const SuccessStoriesAI: React.FC = () => {
         </div>
 
         {/* Two column layout - left fixed image size, right text styles */}
-        <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-16 items-center z-0">
           {/* Left image with exact size on lg */}
-          <div className="w-full lg:w-[670px] lg:h-[510px] overflow-hidden rounded-xl lg:ml-8">
+          <div className="w-full lg:w-[670px] lg:h-[510px] overflow-hidden rounded-l-2xl rounded-r-none lg:ml-8 relative z-10 bg-white">
             <img
               src={current.image}
               alt={current.title}

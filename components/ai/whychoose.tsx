@@ -65,7 +65,7 @@ const WhyChooseUs: React.FC = () => {
           <h2 className="text-3xl md:text-3xl lg:text-4xl font-extrabold text-black-800">
             Our Predective Analytics Capabilities
           </h2>
-          <button className="hidden md:inline-flex items-center px-6 py-3 lg:px-8 lg:py-4 bg-white border border-gray-300 text-gray-800 font-medium rounded-lg hover:bg-gray-100 transition-all duration-300 group">
+          {/* <button className="hidden md:inline-flex items-center px-6 py-3 lg:px-8 lg:py-4 bg-white border border-gray-300 text-gray-800 font-medium rounded-lg hover:bg-gray-100 transition-all duration-300 group">
             Talk to Us
             <svg
               className="ml-2 w-5 h-5 transition-transform duration-300 group-hover:translate-x-1"
@@ -80,7 +80,7 @@ const WhyChooseUs: React.FC = () => {
                 d="M17 8l4 4m0 0l-4 4m4-4H3"
               />
             </svg>
-          </button>
+          </button> */}
         </div>
 
         {/* Main Content */}
@@ -144,7 +144,7 @@ const WhyChooseUs: React.FC = () => {
 
         {/* Mobile Talk to Us Button */}
         <div className="mt-10 md:hidden flex justify-center">
-          <button className="inline-flex items-center px-6 py-3 bg-white border border-gray-300 text-gray-800 font-medium rounded-lg hover:bg-gray-100 transition-all duration-300 group">
+          {/* <button className="inline-flex items-center px-6 py-3 bg-white border border-gray-300 text-gray-800 font-medium rounded-lg hover:bg-gray-100 transition-all duration-300 group">
             Talk to Us
             <svg
               className="ml-2 w-5 h-5 transition-transform duration-300 group-hover:translate-x-1"
@@ -159,7 +159,7 @@ const WhyChooseUs: React.FC = () => {
                 d="M17 8l4 4m0 0l-4 4m4-4H3"
               />
             </svg>
-          </button>
+          </button> */}
         </div>
       </div>
     </section>
