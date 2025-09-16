@@ -1,3 +1,3 @@
-export { default } from '@/app/[locale]/contact-us/page';
+export { default } from '@/app/contact-us/page';
 
 

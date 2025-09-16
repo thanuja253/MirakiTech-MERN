@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 
 const Header = () => {
-  const [activeDropdown, setActiveDropdown] = useState(null);
+  const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [activeServiceTab, setActiveServiceTab] = useState(
     "Enterprise Digital Resilience"
   );
@@ -21,9 +21,9 @@ const Header = () => {
   );
   const [showPhoneMenu, setShowPhoneMenu] = useState(false); // Add phone state
 
-  const dropdownTimeoutRef = useRef(null);
+  const dropdownTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
-  const handleMouseEnter = (dropdown) => {
+  const handleMouseEnter = (dropdown: string) => {
     if (dropdownTimeoutRef.current) {
       clearTimeout(dropdownTimeoutRef.current);
     }
@@ -57,7 +57,14 @@ const Header = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const servicesData = {
+  type ServiceCategory = {
+    sections: string[];
+    quote: string;
+    backgroundImage: string;
+    platforms?: { title: string; items: string[] };
+  };
+
+  const servicesData: Record<string, ServiceCategory> = {
     "AI & ML": {
       sections: ["Predictive Analytics", "Generative AI", "Machine Learning"],
       quote:
@@ -214,7 +221,7 @@ const Header = () => {
   };
 
   // Updated QuoteSection component with better right-side spacing
-  const QuoteSection = ({ quote, backgroundImage, width = "w-100" }) => (
+  const QuoteSection: React.FC<{ quote: string; backgroundImage: string; width?: string }> = ({ quote, backgroundImage, width = "w-100" }) => (
     <div className={`${width} pl-0 pr-0`}>
       {" "}
       {/* Changed pr-4 to pr-0 */}
@@ -470,7 +477,13 @@ const Header = () => {
     </div>
   );
 
-  const renderTabDropdown = (data, activeTab, setActiveTab, menuType) => (
+  type TabData = Record<string, { content: string; hasExplore: boolean; quote: string; backgroundImage: string }>; 
+  const renderTabDropdown = (
+    data: TabData,
+    activeTab: string,
+    setActiveTab: (tab: string) => void,
+    menuType: "insights" | "careers" | "about"
+  ) => (
     <div
       className="fixed top-full left-0 w-full bg-white shadow-lg z-50 border-t border-gray-100"
       style={{ top: "64px" }}
@@ -865,7 +878,7 @@ const Header = () => {
   );
 
   // Add floating call button for transparent state
-  const FloatingCallButton = ({ isScrolled, isHeaderHovered }) => (
+  const FloatingCallButton: React.FC<{ isScrolled: boolean; isHeaderHovered: boolean }> = ({ isScrolled, isHeaderHovered }) => (
     <a
       href="tel:+1234567890"
       className={`lg:hidden fixed right-4 bottom-4 w-12 h-12 rounded-full flex items-center justify-center z-50 ${

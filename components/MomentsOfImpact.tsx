@@ -61,6 +61,8 @@ const MomentsOfImpact = () => {
     return () => clearInterval(intervalId);
   }, [isHovered, slides.length]);
 
+  const altText = typeof slides[currentSlide].title === 'string' ? (slides[currentSlide].title as string) : 'Moments of Impact';
+
   return (
     <div className="bg-gray-100 pt-12 pb-16">
       <div className="max-w-7xl mx-auto px-2">
@@ -159,7 +161,7 @@ const MomentsOfImpact = () => {
           <div className="flex-shrink-0 ml-4 mr-28">
             <Image
               src={slides[currentSlide].image}
-              alt={slides[currentSlide].title}
+              alt={altText}
               width={480}
               height={420}
               priority

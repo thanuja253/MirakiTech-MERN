@@ -157,7 +157,7 @@ const HistoryTimeline: React.FC = () => {
                 <section
                   key={index}
                   id={index.toString()}
-                  ref={(el) => (sectionsRef.current[index] = el)}
+                  ref={(el) => { sectionsRef.current[index] = el; }}
                   className="h-[500px] flex items-start gap-8 p-8 snap-start"
                 >
                   {/* Year Display */}
@@ -235,7 +235,7 @@ const HistoryTimeline: React.FC = () => {
           {/* Right Side - Timeline Navigation */}
           <div className="order-1 lg:order-2">
             <div className="relative h-[500px] overflow-y-auto [scrollbar-width]:none [-ms-overflow-style]:none [&::-webkit-scrollbar]:hidden ml-24 pt-6 pb-6">
-              <div className="text-left mb-3" style={{ fontSize: '1.75rem', marginBlockStart: '.5rem', marginBlockEnd: '1rem', fontFamily: 'inherit', fontWeight: 500, lineHeight: 1.2, color: 'inherit', marginLeft: '-6px' }}>
+              <div className="text-left mb-3 relative z-10" style={{ fontSize: '1.75rem', marginBlockStart: '.5rem', marginBlockEnd: '1rem', fontFamily: 'inherit', fontWeight: 500, lineHeight: 1.2, color: 'inherit', marginLeft: '-6px' }}>
                 {historyData[0]?.year}
               </div>
               <div className="space-y-6 pr-4">
@@ -250,7 +250,7 @@ const HistoryTimeline: React.FC = () => {
                   </div>
                 ))}
               </div>
-              <div className="text-left mt-3" style={{ fontSize: '1.75rem', marginBlockStart: '.5rem', marginBlockEnd: '1rem', fontFamily: 'inherit', fontWeight: 500, lineHeight: 1.2, color: 'inherit', marginLeft: '-6px' }}>
+              <div className="text-left mt-3 relative z-10" style={{ fontSize: '1.75rem', marginBlockStart: '.5rem', marginBlockEnd: '1rem', fontFamily: 'inherit', fontWeight: 500, lineHeight: 1.2, color: 'inherit', marginLeft: '-6px' }}>
                 {historyData[historyData.length - 1]?.year}
               </div>
             </div>
