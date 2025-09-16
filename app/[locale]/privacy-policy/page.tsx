@@ -1,27 +1,36 @@
+import Footer from "@/components/footer/footer";
+import Header from "@/components/header/header";
 import LegalDocument from "@/components/privacy/privacy";
+import TalkToUs from "@/components/talktous/talk";
+
 
 const Policy = () => {
   return (
     <>
       <div
-        className="relative bg-cover text-center mt-[-140px] mb-0 transition-all duration-300 px-4"
+       
+        className="relative bg-cover bg-center text-center mt-[-140px] mb-0 transition-all duration-300 px-4"
         style={{
           backgroundImage: 'url("/images/privacypolicy/privacybanner.jpg")',
           transitionProperty: "background, border, border-radius, box-shadow",
-          minHeight: "400px", // Tall banner
+          minHeight: "clamp(260px, 70vw, 400px)",
           display: "flex",
           alignItems: "flex-start",
           justifyContent: "center",
-          paddingTop: "265px", // Push heading further down
+          paddingTop: "clamp(140px, 40vw, 265px)",
         }}
       >
+          <Header/>
+        {/* overlay for readability on mobile */}
+        <div className="absolute inset-0 bg-black/20"></div>
+
         <h2
-          className="text-white relative z-10"
+          className="text-white relative z-10 mt-12 md:mt-0"
           style={{
             fontFamily: '"Nunito Sans", Sans-serif',
-            fontSize: "54px",
+            fontSize: "clamp(24px, 5.2vw, 54px)",
             fontWeight: 700,
-            lineHeight: "37px",
+            lineHeight: "1.2",
           }}
         >
           MirakiTech – Privacy Policy
@@ -29,6 +38,8 @@ const Policy = () => {
       </div>
 
       <LegalDocument />
+      <TalkToUs/>
+      <Footer/>
     </>
   );
 };
