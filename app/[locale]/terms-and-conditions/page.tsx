@@ -29,7 +29,7 @@ const Policy = () => {
             lineHeight: "37px",
           }}
         >
-          MirakiTech – Terms of Service
+          Miraki Tech – Terms of Service
         </h2>
       </div>
 
