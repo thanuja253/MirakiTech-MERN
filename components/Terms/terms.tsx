@@ -16,8 +16,8 @@ const LegalDocument = () => {
           }}
         >
           <p>
-            Miraki Tech Technologies Private Limited (<b>"Miraki Tech", "we", "us" or "our"</b>) is a pioneering, technology-powered integrated service provider with a unique model rendering human resource management solutions. Your use of the Website, application or Miraki Tech Platform, owned and managed by Miraki Tech, are governed by the following terms and conditions of this Agreement as applicable to the Website, application or Miraki Tech Platform, including the applicable policies which are incorporated herein by way of reference. By mere use of the Website, application or Miraki Tech Platform, you shall be contracting with Miraki Tech and these Terms including the policies constitute your binding obligations with Miraki Tech. <br />
-            IF YOU ARE USING ANY SERVICE AS AN EMPLOYEE, AGENT, OR CONTRACTOR OF A CORPORATION, PARTNERSHIP OR ANY OTHER ENTITY, THEN YOU REPRESENT AND WARRANT THAT YOU HAVE THE AUTHORITY TO SIGN FOR AND BIND SUCH ENTITY IN ORDER TO ACCEPT THE TERMS OF THIS AGREEMENT. THE RIGHTS GRANTED UNDER THIS AGREEMENT ARE EXPRESSLY CONDITIONED UPON ACCEPTANCE BY SUCH AUTHORIZED PERSONNEL. Services offered by Miraki Tech are subject to the terms of our website/platform, policies (<i>i.e. Terms of Use, Privacy Policy, Cancellation and Refund Policy etc.</i>) (<b>"Policies"</b>), available at 'https://www.Miraki Tech.com/' (<b>"Website"</b>). By contacting Miraki Tech for the services or availing the services or by registering with us or by accepting this Agreement, now or in the future, you being the person or entity placing an order for or accessing the Service (<b>"Subscriber"</b> or <b>"Customer"</b>, <b>"you", "your", "yourself" or "user"</b>) signify that you agree to these Terms of the Agreement (<b>"Terms"</b>) and the Policies. This Agreement is effective between You and Us as of the date of Your acceptance of this Agreement. This Terms of Service (<b>"the Agreement"</b>), is entered into by and between Miraki Tech and You. Miraki Tech and Subscriber are each a "party", and together are "parties" to this Agreement. In consideration of the terms and conditions set forth below, the parties agree as follows:
+            Miraki Tech Technologies Private Limited (<b>"Miraki Tech", "we", "us" or "our"</b>) is a pioneering, technology-powered integrated service provider with a unique model rendering human resource management solutions. Your use of the Website, application or Miraki Tech Platform, owned and managed by Miraki Tech, are governed by the following terms and conditions of this Agreement as applicable to the Website, application or Miraki Tech Platform, including the applicable policies which are incorporated herein by way of reference. By mere use of the Website, application or Miraki Tech Platform, You shall be contracting with Miraki Tech and these Terms including the policies constitute your binding obligations with Miraki Tech. <br />
+            IF YOU ARE USING ANY SERVICE AS AN EMPLOYEE, AGENT, OR CONTRACTOR OF A CORPORATION, PARTNERSHIP OR ANY OTHER ENTITY, THEN YOU REPRESENT AND WARRANT THAT YOU HAVE THE AUTHORITY TO SIGN FOR AND BIND SUCH ENTITY IN ORDER TO ACCEPT THE TERMS OF THIS AGREEMENT. THE RIGHTS GRANTED UNDER THIS AGREEMENT ARE EXPRESSLY CONDITIONED UPON ACCEPTANCE BY SUCH AUTHORIZED PERSONNEL. Services offered by Miraki Tech are subject to the terms of our website/platform, policies [<i>i.e. Terms of Use, Privacy Policy, Cancellation and Refund Policy etc.</i>] (<b>"Policies"</b>), available at 'https://www.Miraki Tech.com/' (<b>"Website"</b>). By contacting Miraki Tech for the services or availing the services or by registering with us or by accepting this Agreement, now or in the future, you being the person or entity placing an order for or accessing the Service (<b>"Subscriber"</b> or "Customer", <b>"you", "your", "yourself" or "user"</b>) signify that you agree to these Terms of the Agreement (<b>"Terms"</b>) and the Policies. This Agreement is effective between You and Us as of the date of Your acceptance of this Agreement. This Terms of Service (<b>"the Agreement"</b>), is entered into by and between Miraki Tech and You. Miraki Tech and Subscriber are each a "party", and together are "parties" to this Agreement. In consideration of the terms and conditions set forth below, the parties agree as follows:
             <br />
             <b>1. Definitions</b> 1.1. <b>"Affiliates"</b> shall mean any entity which directly or indirectly controls, is controlled by, or is under common control with the subject entity. "Control" for the purposes of this definition, means direct or indirect ownership or control of more than 50% of the voting interests of the subject entity. 1.2. <b>"Agreement"</b> means this Master Subscription Agreement, including the Service Level Agreement, Data Processing Agreement, Security Agreement, and any other exhibits, addenda, or attachments hereto, and any fully executed Order Form. 1.3. <b>"Authorised User"</b> shall mean an individual user for whom a user license has been purchased by Subscriber pursuant to the terms of the Invoice and this Agreement, and to whom unique user credentials have been given to access Miraki Tech Platform. Authorised Users may include employees, individual contractors or consultants of Subscriber or Subscriber's Affiliates or third party service providers. 1.4. <b>"Confidential Information"</b> shall mean all information disclosed by a party ("Disclosing Party") to the other party ("Receiving Party"), whether orally or in writing, that is designated as confidential or that reasonably should be understood to be confidential given the nature of the information and the circumstances of disclosure. Miraki Tech's Confidential Information shall include the terms of this Agreement and all Invoices (including all non-public pricing information). Confidential Information of each party shall include (without limitation) the business and marketing plans, technology and technical information, product plans and designs, and business processes disclosed by such party. However, Confidential Information shall not include any information that (i) is or becomes generally known to the public without breach of obligation owed to the Disclosing Party, (ii) was known to the Receiving Party prior to its disclosure by the Disclosing Party without breach of any obligation to the Disclosing Party, (iii) is received from a third party without breach of any obligation owed to the Disclosing Party, or (iv) was independently developed by the Receiving Party without the use of Disclosing Party's Confidential Information. 1.5. <b>"Subscriber Data"</b> means electronic data or information submitted to the Miraki Tech Platform by Subscriber. 1.6. <b>"Subscriber Input"</b> means suggestions, enhancement requests, recommendations or other feedback provided by Subscriber, its Employees relating to the operation or functionality of the Miraki Tech Platform. 1.7. <b>"Documentation"</b> shall mean the user manuals and documentation(s), whether in written or electronic form, provided by Miraki Tech to the Subscriber from time to time detailing the features, functionalities and operation of the Miraki Tech Platform. 1.8. <b>"Employee" or "Worker"</b> means employees, consultants, contingent workers, independent contractors, and retirees of Subscriber and its Affiliates, whether actively employed or terminated, whose business record(s) are or may be managed by the Service and for whom a subscription to the Service has been purchased in an Order Form. 1.9. <b>"Improvements"</b> means all improvements, updates, enhancements, error corrections, bug fixes, release notes, upgrades and changes to the Service and Documentation, as developed by Miraki Tech and made generally available for Production use without a separate charge to Subscribers. 1.10. <b>"Intellectual Property"</b> or <b>"IP"</b> shall mean all intellectual property (whether registered or not) including but not limited to patents, designs, literary work, artistic work, audio, video, any translations, adaptations, computer programme and/or any other works, materials, software, source, executable or object code, documentation, methods, apparatus, systems and the like, any copyrightable/patentable material, trade secrets and all trademarks and trade names and any other materials that can be protected under existing or future intellectual property rights in India or any other applicable jurisdiction. 1.11. <b>"Intellectual Property Rights"</b> means any and all common law, statutory and other industrial property rights and intellectual property rights, including copyrights, trademarks, trade secrets, patents and other proprietary rights in the IP issued, honoured or enforceable under any applicable laws anywhere in the world, and all moral rights related thereto. 1.12. <b>"Law"</b> means any local, state, national and/or foreign law, treaties, and/or regulations applicable to the respective party. 1.13. <b>"Malicious Code"</b> means viruses, worms, time bombs, Trojan horses and other malicious code, files, scripts, agents, bots or programs. 1.14. <b>"Order Form"</b> means the ordering documents under which Subscriber subscribes to the Service which is fully executed pursuant to this Agreement. 1.15. <b>"Personal Data"</b> has the definition set forth in the Exhibit 2. 1.16. <b>"Production"</b> means the Subscriber's use of or Miraki Tech's written verification of the availability of the Service (i) to administer Employees; (ii) to generate data for Subscriber's books/records; or (iii) in any decision support capacity. 1.17. <b>"Security Breach"</b> means (i) any actual or reasonably suspected unauthorized use of, loss of, access to or disclosure of, Subscriber Data; provided that an incidental disclosure of Subscriber Data to an Authorized Party or Miraki Tech, where no reasonable suspicion exists that such disclosure or access involves theft, or is fraudulent, criminal or malicious in nature, shall not be considered a "Security Breach" for purposes of this definition, unless such incidental disclosure or incidental access triggers a notification obligation under any applicable Law and (ii) any security breach (or substantially similar term) as defined by applicable Law. 1.18. <b>"Miraki Tech Platform"</b> means Miraki Tech's software-as-a-service applications as described in the Documentation and subscribed to under an Order Form. 1.19. <b>"Non-Miraki Tech Services"</b> shall mean third party applications, services, software, networks, systems, websites or databases that are integrated with the Miraki Tech Platform to interoperate with the Miraki Tech Platform. 1.20. <b>"Invoice"</b> shall mean the document evidencing a subscription to Miraki Tech Services that specifies the description of services subscribed, subscription plan, Subscription Period, number of user licenses purchased and applicable fees. 1.21. <b>"Subscriber Data"</b> shall mean electronic data and information submitted to and stored within the Miraki Tech Platform by the Subscriber or an Authorized User as a result of Subscriber's or Authorised User's use of the Miraki Tech Platform. 1.22. <b>"Subscription Period(s)"</b> shall mean, in respect of each of the Miraki Tech Platform, the duration of validity of each fee-based subscription plan purchased by Subscriber. 1.23. <b>"Usage Limits"</b> shall mean the limits on use of each of the Miraki Tech Platform corresponding to the fee-based subscription plan purchased by the Subscriber. 1.24. <b>"Taxes"</b> shall mean all taxes, duties, levies, imposts, fines or similar governmental assessments, including sales and use taxes, value-added taxes, goods and services taxes, excise, business, service, and other similar transactional taxes imposed by any local, state, provincial or foreign jurisdiction and include the interest and penalties thereon. 1.25. <b>"Terms of Service"</b> shall mean the terms and conditions available for access and use of the Miraki Tech Platform, as modified from time to time.
           </p>
@@ -36,13 +36,13 @@ const LegalDocument = () => {
             <li>use the Miraki Tech Platform in any manner that interferes with or disrupts the integrity, security or performance of the Miraki Tech Platform, its components and the data contained therein;</li>
             <li>sell, resell, license, sublicense, rent, lease, transfer, assign or otherwise make the Miraki Tech Platform available to any third-party without an Authorised User subscription;</li>
             <li>use the Miraki Tech Platform to send or store material containing software viruses, worms or other harmful computer codes, files, scripts or programs;</li>
-            <li>upload or transmit any material that acts as a passive or active information collection mechanism, including clear gifs, 1×1 pixels, web bugs, cookies, or similar devices;</li>
+            <li>Upload or transmit (or attempt to upload or to transmit) any material that acts as a passive or active information collection or transmission mechanism, including without limitation, clear graphics interchange formats (“gifs”), 1×1 pixels, web bugs, cookies, or other similar devices (sometimes referred to as “spyware” or “passive collection mechanisms” or “pcms”). </li>
             <li>use the Miraki Tech Platform to store or transmit any material that is unlawful, abusive, malicious, harassing, tortious, defamatory, vulgar, obscene, libellous, or violates any third party rights;</li>
             <li>permit direct or indirect access to or use of the Miraki Tech Platform in a way that circumvents the Usage Limits;</li>
             <li>use the Miraki Tech Platform in any manner that could damage, disable, overburden, impair or harm any server, network, computer system, or resource of Miraki Tech;</li>
-            <li>allow Authorised User licenses to be shared or reassigned to another user;</li>
-            <li>remove or obscure proprietary notices contained in the Miraki Tech Platform;</li>
-            <li>attempt to gain unauthorized access to the Miraki Tech Platform or its related systems or network;</li>
+            <li>allow Authorised User licenses to be shared or used by more than one individual other than by way of reassigning the user license to a new user. </li>
+            <li>remove or obscure any proprietary or other notices contained in the Miraki Tech Platform.</li>
+            <li>attempt to gain unauthorized access to the Miraki Tech Platform (including features and functionality) or its related systems or network.</li>
             <li>use the Miraki Tech Platform for any form of competitive or benchmarking purposes.</li>
           </ul>
 
@@ -81,7 +81,7 @@ const LegalDocument = () => {
           
             <b>6.2. License to use Suggestion and Feedback.</b> Subscriber grants to Miraki Tech a fully paid-up, royalty free, worldwide, sub-licensable, assignable, irrevocable and perpetual license to use and incorporate into the Miraki Tech Platform any idea, suggestion for enhancement, recommendation, correction or other feedback provided by Subscriber to Miraki Tech in connection with such Subscriber's use of the Miraki Tech Platform.
 
-            <b>6.3. Subscriber Input.</b> Subscriber Input is defined as any information subscriber may have provided Miraki Tech as an idea, feature request, enhancement or bug-fix on Miraki Tech product offerings to Miraki Tech. Miraki Tech shall have a royalty-free, worldwide, transferable, sub-licensable, irrevocable, perpetual license to use or incorporate into the Service any Subscriber Input. Miraki Tech shall have no obligation to make Subscriber Input an Improvement.
+            <b>6.3. Subscriber Input.</b> Subscriber Input is defined as any information subscriber may have provided Miraki Tech as an idea, feature request, enhancement or bug-fix on Miraki Tech product offerings to Miraki Tech. Miraki Tech shall have a royalty-free, worldwide, transferable, sub-licensable, irrevocable, perpetual license to use or incorporate into the Service any Subscriber Input. Miraki Tech shall have no obligation to make Subscriber Input an Improvement.Subscriber shall have no obligation to provide subscriber Input.
 
             <b>6.4. Statistical Data Use.</b> Miraki Tech has exclusive rights to use the statistical data derived from the operation of the Service, including, without limitation, the number of records in the Service, the number and types of transactions, configurations, and reports processed in the Service and the performance results for the Service (the "Aggregated Data"). Nothing herein shall be construed as prohibiting Miraki Tech from utilizing the Aggregated Data for purposes of operating Miraki Tech's business, provided that Miraki Tech's use of Aggregated Data will not reveal the identity, whether directly or indirectly, of any individual or specific data entered by any individual into the Service. In no event does the Aggregated Data include any personally identifiable information or corporate identifiable information.
 
@@ -125,7 +125,7 @@ const LegalDocument = () => {
             11.2. <b>Termination for cause.</b> A party may terminate this Agreement for cause: (i) upon 30 days written notice to the other party of a material breach if such breach remains uncured at the expiration of such period, or (ii) if the other party becomes the subject of a petition in bankruptcy or any other proceeding relating to insolvency, receivership, liquidation or assignment for the benefit of the creditors.
             11.3. <b>Termination by Miraki Tech:</b> Miraki Tech shall be entitled to terminate this Agreement forthwith upon giving written notice of thirty (30) days to the subscriber if it: (i) enters an agreement with creditors without authorisation Miraki Tech and/or steps have been taken for its winding up (other than for the purposes of bona fide reconstruction); (ii) has reasonable grounds to suspect that it has participated in illegal practices and/or acts or been charged in a court of law acts in a manner prejudicial to the interests of Miraki Tech; (iii) commits misconduct, fraudulent, dishonest, undisciplined conduct or breach of integrity or embezzlement or misappropriation or misuse or causing damage to the Software and other property of Miraki Tech; (iv) misrepresents, makes false statements and breaches the representations and warranties under the Agreement; and (v) ceases or threatens to cease to carry on business.
             <b>11.4. Termination for Convenience:</b> Notwithstanding any other provision in this Agreement, Miraki Tech shall at its absolute discretion be entitled to terminate this Agreement without provision of reasons by giving at least 30 (thirty) days prior written notice to the other Party.
-            <b>11.5. Refund.</b> Upon termination for cause by Subscriber, Miraki Tech shall refund any prepaid fees covering the unused portion of the Subscription Period. Upon any termination for cause by Miraki Tech, Subscriber shall expedite all payments due to Miraki Tech and in no event will termination of this Agreement relieve Subscriber of its obligation to pay any fees due to Miraki Tech. Notwithstanding anything contained herein, in the event Subscriber terminates the Agreement except as mentioned in Section 11.2 of the Agreement, Miraki Tech is under no obligation to refund the fees paid by the Subscriber.
+            <b>11.5. Refund.</b> Upon termination for cause by Subscriber, Miraki Tech shall refund Subscriber any prepaid fees covering the unused portion of the Subscription Period. Upon any termination for cause by Miraki Tech, Subscriber shall expedite all payments due to Miraki Tech and in no event will termination of this Agreement relieve Subscriber of its obligation to pay any fees due to Miraki Tech. Notwithstanding anything contained herein, in the event Subscriber terminates the Agreement except as mentioned in Section 11.2 of the Agreement, Miraki Tech is under no obligation to refund the fees paid by the Subscriber.
           
           
             <b>11.6. Retrieval of Subscriber Data.</b> Upon Subscriber's written request made on or prior to expiration or termination of the Agreement, Miraki Tech will give Subscriber limited access to the Miraki Tech Platform for a period of up to thirty (30) days, at no additional cost, solely for purposes of retrieving Subscriber Data. Subject to such thirty day period and Miraki Tech's legal obligations, Miraki Tech has no obligation to maintain or provide any Subscriber Data and may, unless legally prohibited, delete Subscriber Data; provided, however, that Miraki Tech will not be required to remove copies of the Subscriber Data from its backup media and servers until such time as the backup copies are scheduled to be deleted.
@@ -142,7 +142,7 @@ const LegalDocument = () => {
             <b>12.6. Relationship of the Parties.</b> The parties are independent contractors. This Agreement does not create a partnership, franchise, joint venture, agency, fiduciary or employment relationship between the parties. Neither party shall have the power to bind the other or incur obligations on the other party's behalf without the other party's written consent.
           
           
-            <b>12.7. Assignment.</b> Neither party shall assign any of its rights or obligations under this Agreement, whether by operation of law or otherwise, without the prior written consent of the other party (which consent shall not be unreasonably withheld). Any attempt by a party to assign its rights or obligations under this Agreement other than as permitted by this section shall be void and of no effect. Subject to the foregoing, this Agreement shall bind and inure to the benefit of the parties, their respective successors and permitted assigns.
+            <b>12.7. Assignment.</b> Neither party shall assign any of its rights or obligations hereunder,whether by operation of law or otherwise, without the prior written consent of the other party (which consent shall not be unreasonably withheld). Any attempt by a party to assign its rights or obligations under this Agreement other than as permitted by this section shall be void and of no effect. Subject to the foregoing, this Agreement shall bind and inure to the benefit of the parties, their respective successors and permitted assigns.
             <b>12.8. Affairs of the Parties:</b> It has been explicitly agreed between the Parties that at any time within the term of this Agreement, the Subscriber undergoes one of the following including the sale of the company/entity, then the Subscriber shall have the sole unconditional rights, among others, to:
           </p>
           <ul className="list-disc ml-8">
@@ -194,8 +194,8 @@ const LegalDocument = () => {
           <table style={{ width: "100%", borderCollapse: "collapse", marginTop: "16px", marginBottom: "16px" }}>
             <thead>
               <tr style={{ background: "#f2f2f2" }}>
-                <th style={{ border: "1px solid #ddd", padding: "8px", textAlign: "left" }}>Uptime</th>
-                <th style={{ border: "1px solid #ddd", padding: "8px", textAlign: "left" }}>Compensation for Downtime (% of Monthly Subscription Fees)</th>
+                <th style={{ border: "1px solid #ddd", padding: "8px", textAlign: "left", fontWeight: "normal" }}>Uptime</th>
+                <th style={{ border: "1px solid #ddd", padding: "8px", textAlign: "left", fontWeight: "normal" }}>Compensation for Downtime (% of Monthly Subscription Fees)</th>
               </tr>
             </thead>
             <tbody>
@@ -245,39 +245,59 @@ const LegalDocument = () => {
           <table style={{ width: "100%", borderCollapse: "collapse", marginTop: "16px", marginBottom: "16px" }}>
             <thead>
               <tr style={{ background: "#f2f2f2" }}>
-                <th style={{ border: "1px solid #ddd", padding: "8px", textAlign: "left" }}>Severity Level</th>
-                <th style={{ border: "1px solid #ddd", padding: "8px", textAlign: "left" }}>Response hours</th>
-                <th style={{ border: "1px solid #ddd", padding: "8px", textAlign: "left" }}>(business hours)</th>
-                <th style={{ border: "1px solid #ddd", padding: "8px", textAlign: "left" }}>Problem Determination (business hours / business days)</th>
-                <th style={{ border: "1px solid #ddd", padding: "8px", textAlign: "left" }}>Resolution / Restoration / Work-around (business days)</th>
+                <th style={{ border: "1px solid #ddd", padding: "8px", textAlign: "left", fontWeight: "normal" }}>Severity Level</th>
+                <th style={{ border: "1px solid #ddd", padding: "8px", textAlign: "left", fontWeight: "normal" }}>
+                  <div>
+                    <div>Response hours</div>
+                    <div style={{ marginTop: "6px" }}>(business hours)</div>
+                  </div>
+                </th>
+                <th style={{ border: "1px solid #ddd", padding: "8px", textAlign: "left", fontWeight: "normal" }}>Problem Determination (business hours / business days)</th>
+                <th style={{ border: "1px solid #ddd", padding: "8px", textAlign: "left", fontWeight: "normal" }}>Resolution / Restoration / Work-around (business days)</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td style={{ border: "1px solid #ddd", padding: "8px" }}>1</td>
-                <td style={{ border: "1px solid #ddd", padding: "8px" }}>1 hour</td>
-                <td style={{ border: "1px solid #ddd", padding: "8px" }}></td>
+                <td style={{ border: "1px solid #ddd", padding: "8px" }}>
+                  <div>
+                    <div>1 hour</div>
+                    <div style={{ marginTop: "6px" }}>4 hours</div>
+                  </div>
+                </td>
                 <td style={{ border: "1px solid #ddd", padding: "8px" }}>4 hours</td>
-                <td style={{ border: "1px solid #ddd", padding: "8px" }}>8 hours</td>
+                <td style={{ border: "1px solid #ddd", padding: "8px" }}>
+                  <div>
+                    <div>8 hours</div>
+                    <div style={{ marginTop: "6px" }}>24 hours</div>
+                  </div>
+                </td>
               </tr>
               <tr>
                 <td style={{ border: "1px solid #ddd", padding: "8px" }}>2</td>
                 <td style={{ border: "1px solid #ddd", padding: "8px" }}>8 hours</td>
-                <td style={{ border: "1px solid #ddd", padding: "8px" }}></td>
-                <td style={{ border: "1px solid #ddd", padding: "8px" }}>24 hours</td>
+                <td style={{ border: "1px solid #ddd", padding: "8px" }}>
+                  <div>
+                    <div>24 hours</div>
+                    <div style={{ marginTop: "6px" }}>7 days</div>
+                  </div>
+                </td>
                 <td style={{ border: "1px solid #ddd", padding: "8px" }}>3 days</td>
               </tr>
               <tr>
                 <td style={{ border: "1px solid #ddd", padding: "8px" }}>3</td>
-                <td style={{ border: "1px solid #ddd", padding: "8px" }}>24 hours</td>
-                <td style={{ border: "1px solid #ddd", padding: "8px" }}></td>
+                <td style={{ border: "1px solid #ddd", padding: "8px" }}>
+                  <div>
+                    <div>24 hours</div>
+                    <div style={{ marginTop: "6px" }}>10 days</div>
+                  </div>
+                </td>
                 <td style={{ border: "1px solid #ddd", padding: "8px" }}>7 days</td>
                 <td style={{ border: "1px solid #ddd", padding: "8px" }}>10 days</td>
               </tr>
               <tr>
                 <td style={{ border: "1px solid #ddd", padding: "8px" }}>4</td>
                 <td style={{ border: "1px solid #ddd", padding: "8px" }}>24 hours</td>
-                <td style={{ border: "1px solid #ddd", padding: "8px" }}></td>
                 <td style={{ border: "1px solid #ddd", padding: "8px" }}>10 days</td>
                 <td style={{ border: "1px solid #ddd", padding: "8px" }}>14 days</td>
               </tr>
@@ -476,7 +496,7 @@ const LegalDocument = () => {
                     Authorization: Customer data is stored in multi-tenant storage systems accessible to Customers via only application user interfaces and application programming interfaces. Customers are not allowed direct access to the underlying application infrastructure. The authorization model in each of Miraki Tech's products is designed to ensure that only the appropriately assigned individuals can access relevant features, views, and customization options. Authorization to data sets is performed through validating the user's permissions against role-based access policies defined by the Customer
                   </li>
                   <li>
-                    Application Programming Interface (API) access: Public product APIs may be accessed using an API key or through any other authorized
+                    Application Programming Interface (API) access: Public product APIs may be accessed using an API key or through any other authorized process or method.
                   </li>
                 </ul>
                 
@@ -509,17 +529,17 @@ const LegalDocument = () => {
                   <p style={{ marginLeft: "20px" }}><strong>4. Data Input</strong></p>
                   <ul className="list-disc ml-8 space-y-1">
                     <li>
-                      Detection: Miraki Tech uses internal monitoring and management systems to log system behavior, traffic, authentication, and application requests. These systems alert support groups about malicious, unintended, or anomalous activities. Miraki Tech has a support process and personnel to respond to incidents.
+                    Miraki Tech has designed an internal monitoring and management systems to log information about the system behaviour, traffic received, system authentication, and other application requests. Internal systems alert appropriate Platform Support Groups of malicious, unintended, or anomalous activities. Miraki Tech has established support process and personnel for security, operations to respond to various incidents
                     </li>
                     <li>
-                      Response and tracking: Miraki Tech maintains records of security incidents, including descriptions, dates, times, priority, and remediation. Suspected and confirmed incidents are investigated, and appropriate resolution steps are documented to minimize damage or unauthorized disclosure.
+                    Response and tracking: Miraki Tech, maintains a record of known security incidents that includes description, dates and times, priority and remediation process. Suspected and confirmed security incidents are investigated by security, operations, or support personnel; and appropriate resolution steps are identified and documented. For any confirmed incidents, Miraki Tech will take appropriate steps to minimize Product and Customer damage or unauthorized disclosure.
                     </li>
                     <li>
-                      Communication: If Miraki Tech becomes aware of unlawful access to customer data, it will:
+                    Communication: If Miraki Tech becomes aware of unlawful access to Customer data stored within its products, Miraki Tech, will
                       <ul className="list-disc ml-8 space-y-1">
-                        <li>Notify affected customers.</li>
-                        <li>Provide a description of resolution steps.</li>
-                        <li>Provide status updates to the customer contact, as deemed necessary, via a form or email through Customer Support.</li>
+                        <li>notify the affected Customers of the incident </li>
+                        <li>provide a description of the steps taken to resolve the incident; and </li>
+                        <li>provide status updates to the Customer contact, as Miraki Tech deems necessary. Notification(s) of incidents, if any, shall be delivered to one or more of the Customer’s contacts in a form Miraki Tech, selects, which may include via email through Customer Support.</li>
                       </ul>
                     </li>
                   </ul>
@@ -579,29 +599,29 @@ const LegalDocument = () => {
                       <strong>Data Sub-Processor:</strong> Data Sub-Processor means a natural or legal person, public authority, agency or other body which processes Personal Data on behalf of Data Processor.
                     </li>
                     <li>
-                      <strong>GDPR:</strong> GDPR means the General Data Protection Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation).
+                      <strong>GDPR:</strong> The General Data Protection Regulation (GDPR) is a legal framework that sets guidelines for the collection and processing of Personal Data of individuals within the European Union (EU).
                     </li>
                     <li>
-                      <strong>Profiling:</strong> Profiling means any form of automated processing of Personal Data consisting of the use of Personal Data to evaluate certain personal aspects relating to a natural person, in particular to analyse or predict aspects concerning that natural person's performance at work, economic situation, health, personal preferences, interests, reliability, behaviour, location or movements.
+                      <strong>Profiling:</strong> Profiling means any form of automated processing of personal data consisting of the use of personal data to evaluate certain personal aspects relating to a natural person, to analyse or predict aspects concerning that natural person’s performance at work, economic situation, health, personal preferences, interests, reliability, behaviour, location or movements.
                     </li>
                     <li>
                       <strong>Personal Data Breach:</strong> Personal Data Breach means a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, Personal Data transmitted, stored or otherwise processed.
                     </li>
                     <li>
-                      <strong>Consent:</strong> Consent means any freely given, specific, informed and unambiguous indication of the Data Subject's wishes by which he or she, by a statement or by a clear affirmative action, signifies agreement to the processing of Personal Data relating to him or her.
+                      <strong>Consent:</strong> Consent of the Data Subject means any freely given, specific, informed and unambiguous indication of the Data Subject’s wishes by which he or she, by a statement or by a clear affirmative action, signifies agreement to the processing of personal data relating to the Data Subject.
                     </li>
                     <li>
-                      <strong>Data Protection Impact Assessment (DPIA):</strong> Data Protection Impact Assessment means an assessment of the impact of the envisaged processing operations on the protection of Personal Data carried out in accordance with Article 35 of the GDPR.
+                      <strong>Data Protection Impact Assessment (DPIA):</strong>This activity is carried out to enhance compliance with GDPR where processing operations are likely to result in a high risk to the rights and freedoms of Data Subjects.
                     </li>
                     <li>
-                      <strong>Supervisory Authority:</strong> Supervisory Authority means an independent public authority which is established by a Member State pursuant to Article 51 of the GDPR.
+                      <strong>Supervisory Authority:</strong> Supervisory authority means an independent public authority which is established by an EU member state.
                   
                     
-                      Supervisory Authority Concerned: Supervisory Authority Concerned means a supervisory authority which is concerned by the processing of Personal Data because:
+                      Supervisory Authority Concerned means a Supervisory Authority which is concerned by the processing of personal data because: 
                       <ul className="list-disc  space-y-1">
-                        <li>The Data Controller or processor is established on the territory of the Member State of that supervisory authority;</li>
+                        <li>The Data Controller or processor is established on the territory of the Member State of that supervisory authority; </li>
                         <li>Data Subjects residing in the Member State of that supervisory authority are substantially affected or likely to be substantially affected by the processing; or</li>
-                        <li>A complaint has been lodged with that supervisory authority.</li>
+                        <li>A complaint has been lodged with that supervisory authority </li>
                       </ul>
                     </li>
                   </ul>

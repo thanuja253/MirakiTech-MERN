@@ -1,0 +1,112 @@
+{
+  "predictive-analytics": {
+    "banner": {
+      "image": "https://cdn.mirakitech.com/ai-services/predictive-analytics/predictive-banner.png",
+      "breadcrumb": "Home / Services / AI & ML / Predictive Analytics",
+      "title": "Predictive Analytics",
+      "subtitleLine1": "Do away with 'what-ifs,' confidently predict market trends, and boost",
+      "subtitleLine2": "your market share rapidly"
+    }
+  },
+  "generative-ai": {
+    "banner": {
+      "image": "https://cdn.mirakitech.com/ai-services/generative-ai/banner.png",
+      "breadcrumb": "Home / Services / AI & ML / Generative AI",
+      "title": "Generative AI",
+      "subtitleLine1": "Reimagine content creation with safe, scalable GenAI",
+      "subtitleLine2": "tailored for your enterprise"
+    }
+  },
+  "machine-learning": {
+    "banner": {
+      "image": "https://cdn.mirakitech.com/ai-services/machine-learning/banner.png",
+      "breadcrumb": "Home / Services / AI & ML / Machine Learning",
+      "title": "Machine Learning",
+      "subtitleLine1": "Unlock insights from data with high-accuracy models",
+      "subtitleLine2": "deployed reliably at scale"
+    }
+  },
+  "ml-ops": {
+    "banner": {
+      "image": "https://cdn.mirakitech.com/ai-services/mlops/banner.png",
+      "breadcrumb": "Home / Services / AI & ML / MLOps",
+      "title": "MLOps Engineering",
+      "subtitleLine1": "Automate model lifecycle from training to monitoring",
+      "subtitleLine2": "with robust CI/CD for ML"
+    }
+  },
+  "automation": {
+    "banner": {
+      "image": "https://cdn.mirakitech.com/services/automation/banner.png",
+      "breadcrumb": "Home / Services / Automation",
+      "title": "Intelligent Automation",
+      "subtitleLine1": "Streamline operations and remove repetitive work",
+      "subtitleLine2": "with enterprise-grade automation"
+    }
+  },
+  "sap-services": {
+    "banner": {
+      "image": "https://cdn.mirakitech.com/services/sap/banner.png",
+      "breadcrumb": "Home / Services / SAP",
+      "title": "SAP Services",
+      "subtitleLine1": "Accelerate transformation with proven SAP expertise",
+      "subtitleLine2": "across implementations, AMS and automation"
+    }
+  },
+  "cloud-services": {
+    "banner": {
+      "image": "https://cdn.mirakitech.com/services/cloud/banner.png",
+      "breadcrumb": "Home / Services / Cloud",
+      "title": "Cloud Services",
+      "subtitleLine1": "Modernize on secure, cost‑optimized cloud architectures",
+      "subtitleLine2": "built for performance and scale"
+    }
+  },
+  "observability": {
+    "banner": {
+      "image": "https://cdn.mirakitech.com/services/observability/banner.png",
+      "breadcrumb": "Home / Services / Enterprise Digital Resilience / Observability",
+      "title": "Enterprise Observability",
+      "subtitleLine1": "Detect, diagnose and resolve issues faster",
+      "subtitleLine2": "with full‑stack telemetry and AIOps"
+    }
+  },
+  "security": {
+    "banner": {
+      "image": "https://cdn.mirakitech.com/services/security/banner.png",
+      "breadcrumb": "Home / Services / Enterprise Digital Resilience / Security",
+      "title": "Enterprise Security",
+      "subtitleLine1": "Harden your posture with proactive detection",
+      "subtitleLine2": "and rapid incident response"
+    }
+  },
+  "managed-services": {
+    "banner": {
+      "image": "https://cdn.mirakitech.com/services/managed-services/banner.png",
+      "breadcrumb": "Home / Services / Managed Services",
+      "title": "Managed Services",
+      "subtitleLine1": "Keep your critical platforms reliable and cost‑efficient",
+      "subtitleLine2": "with 24x7 operations and SLAs"
+    }
+  },
+  "product-engineering": {
+    "banner": {
+      "image": "https://cdn.mirakitech.com/services/product-engineering/banner.png",
+      "breadcrumb": "Home / Services / Product Engineering",
+      "title": "Product Engineering",
+      "subtitleLine1": "Design, build and scale modern digital products",
+      "subtitleLine2": "with world‑class engineering teams"
+    }
+  },
+  "data-engineering": {
+    "banner": {
+      "image": "https://cdn.mirakitech.com/services/data-engineering/banner.png",
+      "breadcrumb": "Home / Services / Data Engineering",
+      "title": "Data Engineering",
+      "subtitleLine1": "Build trusted, real‑time data foundations",
+      "subtitleLine2": "for analytics, AI and governance"
+    }
+  }
+}
+
+

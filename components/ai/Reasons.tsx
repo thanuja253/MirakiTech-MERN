@@ -8,7 +8,7 @@ type Reason = {
   icon: React.ReactNode;
 };
 
-const reasons: Reason[] = [
+const defaultReasons: Reason[] = [
   {
     id: 1,
     title: "Best-in-breed Solutions",
@@ -44,7 +44,22 @@ const reasons: Reason[] = [
   },
 ];
 
-const Reasons: React.FC = () => {
+type ReasonsProps = {
+  data?: {
+    heading?: string;
+    cards?: Array<{ title: string; description: string; icon: string }>;
+  };
+};
+
+const Reasons: React.FC<ReasonsProps> = ({ data }) => {
+  const headingText = data?.heading || "Here’ are the Reasons; why we're the best in Predictive Analytics";
+  const cards: Reason[] = (data?.cards || []).map((c, idx) => ({
+    id: idx + 1,
+    title: c.title,
+    description: c.description,
+    icon: <img src={c.icon} alt={c.title} width={60} height={60} />,
+  })) as Reason[];
+  const items = (cards.length ? cards : defaultReasons).slice(0, 4);
   return (
     <section className="bg-[#0A152B]">
       <div className="max-w-[1248px] mx-auto px-4 lg:px-8 py-14 md:py-16 lg:py-20">
@@ -59,7 +74,7 @@ const Reasons: React.FC = () => {
               lineHeight: '50px',
             }}
           >
-            Here’ are the Reasons; why we're the best in Predictive Analytics
+            {headingText}
           </h2>
           <a
             href="#contact"
@@ -72,7 +87,7 @@ const Reasons: React.FC = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
-          {reasons.map((item) => (
+          {items.map((item) => (
             <div
               key={item.id + "-card"}
               className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-[1px] p-7 md:p-9 w-full max-w-[610px] min-h-[243px]"
