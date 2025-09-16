@@ -19,42 +19,42 @@ const HeroBanner: React.FC = () => {
       title: "Handcrafting Market-Dominating AI & ML Solutions for Your Success!",
       subtitle: "Automate insights and elevate performance with our top-notch AI & ML, preparing your business for an intelligent future.",
       buttonText: "READ MORE →",
-      backgroundImage: "https://cdn.mirakitech.com/home/ai-ml-banner.jpg"
+      backgroundImage: "/images/aiml.jpg"
     },
     {
       id: 1,
       title: "Automation Maestro: Streamlining Your Business Operations",
       subtitle: "Transform your workflow with our cutting-edge automation solutions that reduce manual effort and boost productivity.",
       buttonText: "READ MORE →",
-      backgroundImage: "https://cdn.mirakitech.com/home/automation-banner.jpg"
+      backgroundImage: "/images/automationn.jpg"
     },
     {
       id: 2,
       title: "SAP Services Excellence: Powering Your Digital Transformation",
       subtitle: "Leverage our comprehensive SAP expertise to optimize your business processes and drive digital innovation.",
       buttonText: "READ MORE →",
-      backgroundImage: "https://cdn.mirakitech.com/home/sap-banner.jpg"
+      backgroundImage: "/images/sapbanner.png"
     },
     {
       id: 3,
       title: "Transformation Catalyst: Accelerating Your Digital Journey",
       subtitle: "Partner with us to navigate complex digital transformations and achieve sustainable business growth.",
       buttonText: "READ MORE →",
-      backgroundImage: "https://cdn.mirakitech.com/home/transformation-banner.jpg"
+      backgroundImage: "/images/transform.jpg"
     },
     {
       id: 4,
       title: "Resilience Expert: Building Robust Business Infrastructure",
       subtitle: "Strengthen your business foundation with our resilience solutions designed for long-term stability and growth.",
       buttonText: "READ MORE →",
-      backgroundImage: "https://cdn.mirakitech.com/home/resilience-banner.jpg"
+      backgroundImage: "/images/expert.png"
     },
     {
       id: 5,
       title: "Cloud Wizard: Mastering Cloud Solutions for Modern Business",
       subtitle: "Unlock the full potential of cloud technology with our expert guidance and innovative cloud strategies.",
       buttonText: "READ MORE →",
-      backgroundImage: "https://cdn.mirakitech.com/home/cloud-banner.jpg"
+      backgroundImage: "/images/cloud-wizaed.png"
     }
   ];
 
@@ -87,7 +87,7 @@ const HeroBanner: React.FC = () => {
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-between">
-        <div className="max-w-[1248px] mx-auto pl-4 lg:pl-8 pr-4 lg:pr-8 h-full flex flex-col justify-center">
+        <div className="max-w-[1248px] mx-auto pl-2 lg:pl-6 pr-4 lg:pr-8 h-full flex flex-col justify-center">
           <div className="flex justify-start -ml-80">
            {/* Main Content */}
            <div>
@@ -147,7 +147,7 @@ const HeroBanner: React.FC = () => {
         </div>
 
         {/* Navigation */}
-        <div className="max-w-[1248px] mx-auto px-4 lg:px-8 pb-12">
+        <div className="max-w-[1248px] mx-auto px-2 lg:px-6 pb-12">
           <div className="flex space-x-24">
             {navigationItems.map((item, index) => (
               <div key={index} className="relative">
